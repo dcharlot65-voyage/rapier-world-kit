@@ -1,0 +1,20 @@
+{
+  "name": "@voyagetracable/rapier-world-kit",
+  "version": "1.0.0",
+  "description": "Deterministic 60 Hz WASM-SIMD physics accumulator, quaternion slerp pose interpolator, Archimedes buoyancy, and 4-wheel raycast suspension solver.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "homepage": "https://overture.playdimension.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dcharlot65-voyage/rapier-world-kit.git"
+  },
+  "license": "MIT OR Apache-2.0",
+  "author": "Voyage Tracable, LLC <contact@voyagetracable.com>"
+}
